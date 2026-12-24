@@ -1,0 +1,21 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local environment / secrets
+.env
+.venv/
+venv/
+
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Power BI binary artifacts (report lives in Microsoft Fabric)
+*.pbix
+*.pbit
