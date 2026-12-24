@@ -1,5 +1,5 @@
 Suggested attachment: `dashboard/Earthquake Dashboard.jpg`
-Suggested link (optional): add your GitHub repository URL for this folder before posting.
+GitHub repo: https://github.com/A7med-3laa227/worldwide-earthquake-events-fabric
 
 ---
 
