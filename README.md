@@ -6,7 +6,6 @@
 ![PySpark](https://img.shields.io/badge/PySpark-EC6603?style=flat-square)
 ![Power_BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square)
 ![USGS_API](https://img.shields.io/badge/USGS_API-GeoJSON-blue?style=flat-square)
-![License_MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)
 
 An end-to-end data engineering project that ingests worldwide earthquake events from the
 **USGS Earthquake Catalog API** into **Microsoft Fabric**, processes them through a
