@@ -19,3 +19,6 @@ Desktop.ini
 # Power BI binary artifacts (report lives in Microsoft Fabric)
 *.pbix
 *.pbit
+
+# Personal drafts (kept locally, not published)
+LINKEDIN_POST.md
